@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Your Giga Pet</title>
+    <meta name="description" content="GigaPet - a virtual pet game">
+    <link id="favicon" rel="icon" href="https://glitch.com/edit/favicon-app.ico" type="image/x-icon">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>Your Giga Pet 🐾</h1>
+    </header>
+
+    <main>
+      <!-- Pet image section - replace src with your own pet image URL -->
+      <section class="pet-image-container">
+        <img class="pet-image" src="images/Adobe Express - file (1).png" alt="My pet dog">
+      </section>
+
+      <section class="dashboard">
+        <div>Name: <strong><span class="name"></span></strong></div>
+        <div>Weight: <strong><span class="weight"></span> pounds</strong></div>
+        <div>Happiness: <strong><span class="happiness"></span> tail wags (per min)</strong></div>
+
+        <div>Energy: <strong><span class="energy"></span> / 10</strong></div>
+
+        <div class="speech-bubble" id="speech-bubble"></div>
+
+        <div class="button-container">
+          <button class="treat-button">🦴 Treat</button>
+          <button class="play-button">⚾ Play</button>
+          <button class="exercise-button">🏃 Exercise</button>
+          <button class="nap-button">😴 Nap</button>
+          <button class="bath-button">🛁 Bath</button>
+          <button class="vet-button">💊 Vet Visit</button>
+        </div>
+
+        <div>Mood:</div>
+        <div class="mood-bar">
+          <div class="mood-fill">
+          </div>
+        </div>
+      </section>
+      
+      <section class="dashboard dev-tools-demo" style="border-color: #f4b400;">
+        <h2 style="font-size: 18px; margin-bottom: 10px;">DevTools Testing Pane</h2>
+        <div class="button-container">
+          <button onclick="testLogging()">Run Logs</button>
+          <button onclick="trigger404()">Trigger 404</button>
+          <button onclick="triggerTypeError()">Trigger TypeError</button>
+          <button onclick="triggerViolation()">Trigger Violation</button>
+          <button onclick="buggyMath()">Trigger Bug</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-2.2.1.min.js"
+            integrity="sha256-gvQgAFzTH6trSrAWoH1iPo9Xc96QxSZ3feW6kem+O00="
+            crossorigin="anonymous"></script>
+  </body>
+</html>
